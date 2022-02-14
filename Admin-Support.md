@@ -1,4 +1,3 @@
-## Bot Admin
 Users with the `Bot Admin` role must be able to do the following:
  * Clear the queue regardless of whether it's popped or not.
  * Remove an active match.
