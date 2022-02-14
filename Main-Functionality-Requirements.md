@@ -1,5 +1,3 @@
-# Main Functionality Requirements
-
 ## The Queue
  * A user can join the queue for 60 minutes if they are not in an active match.
  * A user can leave the queue at any time as long as the queue has not "popped."
