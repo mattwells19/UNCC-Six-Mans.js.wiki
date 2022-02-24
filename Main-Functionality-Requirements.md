@@ -4,8 +4,7 @@
  * Once a queue reaches 6 players, those players in the queue vote for teams to be randomized or allow captains to pick. The first option with the majority vote (4) is selected. The queue is then considered "popped."
 
 ## Random
- * All 6 players are randomly assigned to both teams.
-   * Optionally: Assign teams so that the MMR difference between the two teams is as close to 0 as possible.
+ * Teams are assigned so that the MMR difference between the two is as close to 0 as possible.
  * Teams are now set and an active match is now created with the set teams and the queue is cleared.
 
 ## Captains
