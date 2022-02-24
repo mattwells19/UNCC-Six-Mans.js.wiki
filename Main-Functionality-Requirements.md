@@ -1,8 +1,7 @@
 ## The Queue
  * A user can join the queue for 60 minutes if they are not in an active match.
  * A user can leave the queue at any time as long as the queue has not "popped."
- * Once a queue reaches 6 players anyone in the queue can choose for teams to be randomized or allow captains to pick. The queue is then considered "popped."
-   * Up for consideration: Should choosing random/captains also be a majority vote?
+ * Once a queue reaches 6 players, those players in the queue vote for teams to be randomized or allow captains to pick. The first option with the majority vote (4) is selected. The queue is then considered "popped."
 
 ## Random
  * All 6 players are randomly assigned to both teams.
