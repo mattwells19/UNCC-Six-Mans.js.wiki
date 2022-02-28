@@ -14,3 +14,4 @@ If you have questions or have suggestions for something to add feel free to reac
    * [Stale Queue Timer](https://github.com/mattwells19/UNCC-Six-Mans.js/wiki/Main-Functionality-Requirements#stale-queue-timer)
    * [Broken Queue](https://github.com/mattwells19/UNCC-Six-Mans.js/wiki/Main-Functionality-Requirements#broken-queue)
    * [Reporting Matches](https://github.com/mattwells19/UNCC-Six-Mans.js/wiki/Main-Functionality-Requirements#reporting-matches)
+ * [Seasons and Special Events](https://github.com/mattwells19/UNCC-Six-Mans.js/wiki/Seasons-and-Special-Events)
